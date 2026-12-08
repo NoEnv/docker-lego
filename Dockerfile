@@ -1,1 +1,1 @@
-FROM goacme/lego:v5.5.2
+FROM goacme/lego:v5.9.0
